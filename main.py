@@ -6,7 +6,7 @@ from pathlib import Path
 
 ENTRY = """Santal 33 at the Kitchen Table: Beginner Perfume Recipe
 
-A warm sandalwood perfume inspired by Santal 33, made safely at home.
+A warm sandalwood perfume inspired by Santal 33, made safely at home. Before weighing, check each material's supplier IFRA limit.
 
 Ingredients (100.0 g):
 Perfumer's alcohol 79.5 g
